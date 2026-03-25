@@ -1,0 +1,537 @@
+Raider
+
+#Mach
+0
+#IYsym   IZsym   Zsym
+  0       0        0
+#Sref    Cref    Bref
+5522.0  20.00  216.0
+#Xref    Yref    Zref
+200.00   0.00   0.00
+#
+#
+#=======================================
+SURFACE
+CanardRight
+#Nchordwise   Cspace
+    16         1
+COMPONENT
+ 1
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000   0.000  -6.520  16.00   1.00     10     -2 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  19.490  -6.520  16.00   1.00      3      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  22.440  -7.520  16.00   1.00      5      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  24.962 -10.521  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  25.697 -13.261  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  26.895 -15.832  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  28.523 -18.156  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  30.529 -20.162  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  32.853 -21.790  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  35.424 -22.988  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  38.164 -23.723  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  40.990 -23.970  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  43.816 -23.723  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  46.556 -22.988  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  49.127 -21.790  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  51.451 -20.162  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  53.457 -18.156  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  55.085 -15.832  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  56.283 -13.261  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  57.018 -10.521  16.00   1.00      4      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  59.538  -7.521  16.00   1.00      4      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  62.500  -6.520  16.00   1.00     18      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+150.540  81.990  -6.520   9.84   1.00     18      1 
+AFILE
+NACA_4414.dat
+#=======================================
+SURFACE
+CanardLeft
+#Nchordwise   Cspace
+    16         1
+COMPONENT
+ 1
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+150.540 -81.990  -6.520   9.84   1.00     18      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -62.500  -6.520  16.00   1.00      4      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -59.538  -7.521  16.00   1.00      4      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -57.018 -10.521  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -56.283 -13.261  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -55.085 -15.832  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -53.457 -18.156  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -51.451 -20.162  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -49.127 -21.790  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -46.556 -22.988  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -43.816 -23.723  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -40.990 -23.970  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -38.164 -23.723  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -35.424 -22.988  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -32.853 -21.790  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -30.529 -20.162  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -28.523 -18.156  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -26.895 -15.832  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -25.697 -13.261  16.00   1.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -24.962 -10.521  16.00   1.00      5      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -22.440  -7.520  16.00   1.00      3      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000 -19.490  -6.520  16.00   1.00     10      2 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+149.000  -0.000  -6.520  16.00   1.00     10      2 
+AFILE
+NACA_4414.dat
+#=======================================
+SURFACE
+Canard Motor Spar R
+#Nchordwise   Cspace
+     9         1
+YDUPLICATE
+0.0
+COMPONENT
+ 3
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+150.270  24.962  -6.520   9.14   0.00     28      1 
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+150.270  57.085  -6.520   9.14   0.00     28      1 
+#=======================================
+SURFACE
+Wing
+#Nchordwise   Cspace
+    16         1
+YDUPLICATE
+0.0
+COMPONENT
+ 11
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900   0.000   6.730  20.00   0.00      8     -2 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  19.500   6.730  20.00   0.00      2      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  22.500   5.730  20.00   0.00      4      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  24.972   2.729  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  25.707  -0.011  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  26.905  -2.582  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  28.533  -4.906  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  30.539  -6.912  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  32.862  -8.540  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  35.434  -9.738  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  38.174 -10.473  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  41.000 -10.720  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  43.826 -10.473  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  46.566  -9.738  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  49.138  -8.540  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  51.461  -6.912  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  53.467  -4.906  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  55.095  -2.582  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  56.293  -0.011  20.00   0.00      1      0 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  57.028   2.729  20.00   0.00      5      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  59.548   5.729  20.00   0.00      3      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+231.900  62.520   6.730  20.00   0.00     20      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+233.403 110.000   6.730  13.83   0.00      1      1 
+AFILE
+NACA_4414.dat
+#---------------------------------------
+SECTION
+#Xle     Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+233.403 111.000   6.730  13.83   0.00      1      1 
+AFILE
+NACA_4414.dat
+#=======================================
+SURFACE
+Wing Motor Spar
+#Nchordwise   Cspace
+     9         1
+YDUPLICATE
+0.0
+COMPONENT
+ 13
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+234.900  24.972   6.730  11.85   0.00     28      1 
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+234.900  57.028   6.730  11.85   0.00     28      1 
+#=======================================
+SURFACE
+Winglet
+#Nchordwise   Cspace
+    16         1
+YDUPLICATE
+0.0
+COMPONENT
+ 11
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+233.403 111.000   6.730  13.83   0.00      4      1 
+AFILE
+NACA_0012.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+235.500 111.000   9.730  11.77   0.00     14      1 
+AFILE
+NACA_0012.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+241.000 111.000  22.730   8.17   0.00     14      1 
+AFILE
+NACA_0012.dat
+#
+#=======================================
+SURFACE
+Vertical Tail
+#Nchordwise   Cspace
+    16         1
+COMPONENT
+ 7
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+261.450   0.000  10.638  18.00   0.00     18      1 
+AFILE
+NACA_0012.dat
+#---------------------------------------
+SECTION
+#Xle    Yle     Zle     Chord   Ainc  Nspanwise  Sspace
+270.350   0.000  31.480  11.55   0.00     18      1 
+AFILE
+NACA_0012.dat
+#
